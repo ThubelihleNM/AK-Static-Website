@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA - My Website</title>
+
+    <!-- Embedded CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f8fafc;
+            color: #1e293b;
+        }
+
+        /* Navigation */
+        header {
+            background: #101827;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #818cf8;
+            font-size: 28px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #818cf8;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 450px;
+            background: #101827;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #6366f1;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #4f46e5;
+        }
+
+        /* About */
+        .about {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 600px;
+            margin: 20px auto;
+            line-height: 1.7;
+            color: #64748b;
+        }
+
+        /* Services */
+        .services {
+            padding: 70px 8%;
+            background: #eef2ff;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .card {
+            flex: 1;
+            background: white;
+            padding: 35px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .card p {
+            margin-top: 15px;
+            color: #64748b;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">NOVA.</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Build Something Amazing.</h1>
+        <p>Welcome to our website. We create modern and beautiful digital experiences.</p>
+        <a href="#about" class="btn">Get Started</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>We are passionate about creating modern websites that are simple, creative and user-friendly.</p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🎨 Web Design</h3>
+                <p>Beautiful and modern website designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Development</h3>
+                <p>Fast and responsive website development.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Digital Growth</h3>
+                <p>Helping businesses grow online.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@example.com</p>
+        <a href="mailto:hello@example.com" class="btn">Send Email</a>
+    </section>
+
+    <footer>
+        <p>© 2026 NOVA. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA - My Website</title>
+
+    <!-- Embedded CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f8fafc;
+            color: #1e293b;
+        }
+
+        /* Navigation */
+        header {
+            background: #101827;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #818cf8;
+            font-size: 28px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #818cf8;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 450px;
+            background: #101827;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            background: #6366f1;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #4f46e5;
+        }
+
+        /* About */
+        .about {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 600px;
+            margin: 20px auto;
+            line-height: 1.7;
+            color: #64748b;
+        }
+
+        /* Services */
+        .services {
+            padding: 70px 8%;
+            background: #eef2ff;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .card {
+            flex: 1;
+            background: white;
+            padding: 35px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .card p {
+            margin-top: 15px;
+            color: #64748b;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">NOVA.</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Build Something Amazing.</h1>
+        <p>Welcome to our website. We create modern and beautiful digital experiences.</p>
+        <a href="#about" class="btn">Get Started</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>We are passionate about creating modern websites that are simple, creative and user-friendly.</p>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🎨 Web Design</h3>
+                <p>Beautiful and modern website designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Development</h3>
+                <p>Fast and responsive website development.</p>
+            </div>
+
+            <div class="card">
+                <h3> Digital Growth</h3>
+                <p>Helping businesses grow online.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@example.com</p>
+        <a href="mailto:hello@example.com" class="btn">Send Email</a>
+    </section>
+
+    <footer>
+        <p>© 2026 NOVA. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
